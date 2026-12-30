@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Gece Yarısı Kütüphanesi</title>
+<meta name="claude:search" content="Türkçe bilgisayarlı tomografi (BT) ve MR öğrenme uygulaması. Gece kütüphanesi görünümünde kitaplar, 15 adımlı dersler, soru bankası, aralıklı tekrar, sınavlar, yanlışlar defteri, gelişim grafikleri ve 3B BT cihazı laboratuvarı içerir. Tıbbi görüntüleme öğrencileri için ders çalışma platformu.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,600;0,700;1,400&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="simge-180.png">
+<link rel="icon" href="simge-192.png">
+<meta name="theme-color" content="#0b1226">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Gece Yarısı">
+<meta name="robots" content="noindex">
+<script>window.GYK_WEB=1</script>
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
+</head>
+<body class="giriste">
+<div id="giris" role="dialog" aria-modal="true" aria-label="Açılış"><figure><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 3 4v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+<blockquote>İnsan hayallerine doğru güvenle yürüdüğü ve hayalindeki hayatı yaşamak için çaba gösterdiği takdirde gündelik hayatın akışı içinde aklına dahi gelmeyecek bir başarıya ulaşacaktır.</blockquote>
+<figcaption>— Thoreau, Walden —<br>Gece Yarısı Kütüphanesi, sf. 124</figcaption>
+<p class="ithaf">Kudret’e sevgilerimle</p>
+<button type="button" class="dg ana" onclick="var g=document.getElementById('giris');g.classList.add('git');document.body.classList.remove('giriste');setTimeout(function(){g.remove()},500)">Kütüphaneye gir</button>
+<div class="ekle" id="ekle" hidden><button type="button" class="dg ince" id="ekle-b">Telefona uygulama olarak ekle</button><p id="ekle-y" hidden></p></div></figure></div>
+<a class="atla" href="#uyg" onclick="event.preventDefault();document.getElementById('uyg').focus()">İçeriğe geç</a>
+<header class="ust"><a class="marka" href="#ana"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 3 4v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14" fill="none" stroke="currentColor" stroke-width="1.800"/></svg><span>Gece Yarısı Kütüphanesi</span></a>
+<nav aria-label="Ana menü"><a data-n href="#ana"><svg class="ik" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Ana salon</span></a><a data-n href="#kitaplar"><svg class="ik" viewBox="0 0 24 24"><path d="M5 4h5a2 2 0 012 2v14a2 2 0 00-2-2H5zM19 4h-5a2 2 0 00-2 2v14a2 2 0 012-2h5z"/></svg><span>Kitaplar</span></a><a data-n href="#tekrar"><svg class="ik" viewBox="0 0 24 24"><path d="M5 12a7 7 0 0112-5l2 2M19 4v5h-5M19 12a7 7 0 01-12 5l-2-2M5 20v-5h5"/></svg><span>Tekrar</span></a><a data-n href="#sinav"><svg class="ik" viewBox="0 0 24 24"><path d="M7 3h8l4 4v14H7zM10 11h6M10 15h6M10 7h2"/></svg><span>Sınav</span></a><a data-n href="#ogretmen"><svg class="ik" viewBox="0 0 24 24"><path d="M12 4L2 9l10 5 10-5zM6 11.500V17c3 2.500 9 2.500 12 0v-5.500M22 9v6"/></svg><span>Öğretmen</span></a></nav>
+<a class="ayr" data-n href="#ayarlar" aria-label="Ayarlar"><svg class="ik" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M16 5v4M8 15v4"/></svg></a></header>
+<main id="uyg" tabindex="-1"><p class="bek">Lambalar yakılıyor…</p></main>
+<div id="bildir" role="status" aria-live="polite"></div>
+<script type="module" src="js/app.js"></script>
+<script src="web.js"></script>
+</body>
+</html>
